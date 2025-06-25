@@ -1,0 +1,9 @@
+# Unneeded hugo artifacts
+public/
+resources/_gen/
+assets/jsconfig.json
+hugo_stats.json	
+# Ignore node packages
+node_modules/
+# Server lock file
+.hugo_build.lock
