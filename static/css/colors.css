@@ -69,6 +69,6 @@
 }
 
 main {
-        text-justify: inter-word;
-        text-rendering: optimizeLegibility;
+    text-justify: inter-word;
+    text-rendering: optimizeLegibility;
 }

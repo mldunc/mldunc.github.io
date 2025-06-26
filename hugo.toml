@@ -73,14 +73,17 @@ wrapperClass = 'highlight'
 #tabWidth = 4
 
 [params.sharingbuttons]
-facebook = true
-twitter = true
-email = true
-linkedin = true
-reddit = true
-whatsapp = true
-hackernews = true
-telegram = true
+facebook = false
+twitter = false
+email = false
+linkedin = false
+reddit = false
+whatsapp = false
+hackernews = false
+telegram = false
 
 [params.buymeacoffee]
+code = ""
+
+[params.commentEngine]
 code = ""
