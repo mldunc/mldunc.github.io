@@ -44,7 +44,7 @@ images = ['images/logo.jpg']
 footnote = """
 """
 #keywords = ["hugo", "latex", "theme", "blog", "texify", "texify2", "weastur"]
-customCSS = ["css/syntax.css", "css/overrides.css"]
+customCSS = ["css/colors.css", "css/syntax.css"]
 customJS = []
 dateFormat = "January 2, 2006"
 since = "2025"
@@ -53,9 +53,24 @@ toc = false
 showWordCount = false
 showReadingTime = true
 rootFontSize = "120%"
-math = true
+math = false
 enableDuckDuckGoSearchBox = true
 numberedSubtitles = false
+
+[markup.highlight]
+anchorLineNos = false
+codeFences = true
+guessSyntax = false
+hl_Lines = ''
+hl_inline = false
+lineAnchors = ''
+lineNoStart = 1
+lineNos = true
+lineNumbersInTable = false
+noClasses = false
+#style = 'gruvbox-light'
+wrapperClass = 'highlight'
+#tabWidth = 4
 
 [params.sharingbuttons]
 facebook = true
